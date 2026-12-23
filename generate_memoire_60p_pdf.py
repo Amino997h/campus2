@@ -13,7 +13,7 @@ PDF_PATH = "/home/antigravity/campus/Campus_Memoire_AR_60p.pdf"
 CSS = """
 @page {
   size: A4;
-  margin: 25mm 25mm 25mm 25mm;
+  margin: 27mm 25mm 27mm 25mm;
   @top-center {
     content: "مذكرة تخرج (قرار 1275 – مؤسسة ناشئة)  |  مشروع Campus";
     font-family: 'Noto Sans Arabic', 'Amiri', 'DejaVu Sans', sans-serif;
@@ -38,8 +38,8 @@ body {
   direction: rtl;
   text-align: justify;
   color: #1f2937;
-  font-size: 14.5pt;
-  line-height: 2.15;
+  font-size: 16.8pt;
+  line-height: 2.92;
   margin: 0;
   padding: 0;
 }
@@ -49,7 +49,7 @@ body {
 .cover-header { font-size: 13.5pt; font-weight: bold; color: #0f2547; line-height: 1.9; margin-bottom: 12mm; }
 .cover-badge { background: #f1f5f9; border: 2px solid #0f2547; border-radius: 10px; padding: 14px 20px; margin: 0 auto 14mm auto; width: 88%; }
 .cover-badge h3 { margin: 0 0 6px 0; color: #0f2547; font-size: 14.5pt; }
-.cover-badge p { margin: 0; color: #334155; font-size: 12pt; }
+.cover-badge p { margin: 0; color: #334155; font-size: 13pt; }
 .cover-title { font-size: 28pt; font-weight: 800; color: #1e4e8c; margin: 10mm 0 6mm 0; }
 .cover-subtitle { font-size: 15.5pt; font-weight: bold; color: #0f2547; margin-bottom: 16mm; }
 .cover-meta { width: 100%; margin-top: 10mm; }
@@ -64,7 +64,7 @@ body {
   margin-bottom: 16px;
   break-inside: avoid;
 }
-.chapter-banner .ch-label { font-size: 12pt; color: #93c5fd; font-weight: bold; margin-bottom: 4px; }
+.chapter-banner .ch-label { font-size: 13pt; color: #93c5fd; font-weight: bold; margin-bottom: 4px; }
 .chapter-banner .ch-title { font-size: 17.5pt; font-weight: bold; margin: 0; }
 
 h1 { font-size: 15.5pt; color: #0f2547; border-right: 4px solid #1e4e8c; padding-right: 10px; margin: 16px 0 8px 0; break-after: avoid; }
@@ -74,7 +74,7 @@ p { margin: 0 0 10px 0; }
 ul { margin: 6px 0 12px 0; padding-right: 22px; }
 li { margin-bottom: 5px; }
 
-table { width: 100%; border-collapse: collapse; margin: 12px 0 16px 0; font-size: 12pt; break-inside: avoid; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0 16px 0; font-size: 13pt; break-inside: avoid; }
 th { background-color: #0f2547; color: #ffffff; font-weight: bold; padding: 9px 10px; border: 1px solid #cbd5e1; text-align: center; }
 td { padding: 8px 10px; border: 1px solid #cbd5e1; vertical-align: top; text-align: right; }
 tr:nth-child(even) td { background-color: #f8fafc; }
@@ -88,8 +88,8 @@ tr:nth-child(even) td { background-color: #f8fafc; }
   margin: 12px 0 16px 0;
   break-inside: avoid;
 }
-.callout-title { font-weight: bold; color: #0f2547; margin-bottom: 4px; font-size: 12pt; }
-.figure-caption { text-align: center; font-size: 12pt; font-weight: bold; color: #1e4e8c; margin-bottom: 14px; break-before: avoid; }
+.callout-title { font-weight: bold; color: #0f2547; margin-bottom: 4px; font-size: 13pt; }
+.figure-caption { text-align: center; font-size: 13pt; font-weight: bold; color: #1e4e8c; margin-bottom: 14px; break-before: avoid; }
 .svg-wrap { text-align: center; margin: 12px 0 4px 0; break-inside: avoid; }
 """
 
@@ -287,6 +287,10 @@ def build_html():
     <p>يُعدّ التحقق من الهوية حجر الزاوية في أي مجتمع أكاديمي؛ إذ إن غيابه يؤدي إلى تدني جودة النقاش وانتشار المحتوى العشوائي أو الانتحال. لذا تعتمد الأنظمة الحديثة على أساليب تحقق متعددة العوامل (مثل البريد المؤسسي المعتمد ورموز QR الرسمية) لتحقيق توازن بين الأمان وسهولة التسجيل.</p>
     <h2>1.1.3 واقع التواصل الأكاديمي في الجامعات الجزائرية</h2>
     <p>يعتمد الطلبة في الجامعات الجزائرية بشكل شبه كلي على مجموعات غير رسمية في منصات التواصل العامة، وهو ما يفرز ثلاثة تحديات يومية: غياب التوثيق، ضياع الملفات المهمة وسط المحادثات الجانبية، وصعوبة التمييز بين المعلومة العلمية الدقيقة والاجتهادات غير الموثوقة.</p>
+    
+    <h2>1.1.4 دور الرقمنة في جودة التعليم العالي</h2>
+    <p>تُسهم المنصات الرقمية الموثّقة في رفع جودة العملية التعليمية عبر تقليص الفجوة الزمنية بين الأستاذ والطالب، وتسهيل تداول المراجع المعتمدة، وإتاحة أدوات مساعدة على الفهم الذاتي. وفي السياق الجزائري، يمثل ربط هذه المنصات بالبنية الرقمية الرسمية (PROGRES و .dz) خطوة نوعية نحو جامعة ذكية متصلة.</p>
+
     <h1>1.2 الركائز التقنية العامة للمنصة (دون كشف الأسرار البرمجية)</h1>
     <h2>1.2.1 التطوير متعدد المنصات والخدمات السحابية</h2>
     <p>لضمان وصول المنصة إلى أكبر شريحة ممكنة من الطلبة بمختلف أجهزتهم (Android و iOS) وبأقل تكلفة تشغيلية مناسبة لمؤسسة ناشئة، اعتمد المشروع على نهج التطوير متعدد المنصات (Cross-Platform)، مع خدمات سحابية فورية (BaaS) لإدارة المصادقة وتحديث المنشورات والرسائل لحظياً.</p>
@@ -294,6 +298,12 @@ def build_html():
     <p>تسمح تقنيات التعلم الآلي المدمجة في الهواتف (On-Device ML) بإجراء فحوصات سريعة لبطاقة الطالب (QR، OCR، وكشف الوجه) محلياً دون إرسال صور البطاقات بشكل مفرط، مما يعزز الخصوصية. كما تتيح النماذج اللغوية الكبيرة (LLMs) للطالب طرح أسئلة مباشرة على ملفات المحاضرات (PDF) والحصول على ملخصات وشروحات فورية بلغة سؤاله.</p>
     <h2>1.2.3 متطلبات الأداء وتجربة المستخدم في تطبيقات EdTech</h2>
     <p>يتطلب تصميم تطبيق موجه للطلبة مراعاة تنوع الهواتف الذكية وسرعات الإنترنت المختلفة. لذلك يركز Campus على واجهات خفيفة وسريعة الاستجابة، مع تقليل استهلاك البيانات وعرض المحتوى العلمي بشكل واضح ومقروء.</p>
+    
+    <h2>1.2.4 معالجة المستندات بالذكاء الاصطناعي (Document AI)</h2>
+    <p>يمثّل التعامل مع المراجع العلمية الطويلة بصيغة PDF تحدياً يومياً للطالب الجامعي، خاصة عندما تكون المراجع بلغات أجنبية أو تحتوي على مفاهيم معقدة. يعتمد Campus AI على تقنيات فهم المستندات متعددة الوسائط، حيث يتيح للطالب طرح أسئلة مباشرة والحصول على إجابات مهيكلة (عناوين، نقاط رئيسية، وشروحات مبسطة) باللغة التي يختارها، مما يقلص زمن المراجعة ويرفع جودة الفهم.</p>
+    <h2>1.2.5 أمان البيانات وحماية الخصوصية في المنصات التعليمية</h2>
+    <p>تفرض القوانين الحديثة لحماية المعطيات الشخصية (مثل القانون الجزائري 18-07) التزاماً صارماً بتقليل البيانات الحساسة المخزنة. لذلك، يتم فحص بطاقة الطالب محلياً على جهاز المستخدم دون رفع صور البطاقات إلى خوادم عامة، كما تُفصل صلاحيات الوصول بين المستخدمين الموثقين وغير الموثقين.</p>
+
     <h1>1.3 الدراسة المرجعية والمقارنة مع الحلول المشابهة</h1>
     <p>يعتمد الطلبة حالياً على أدوات متفرقة (مجموعات Facebook/Telegram، LinkedIn، ResearchGate، وتطبيقات PDF AI منفصلة). يوضح الجدول التالي الفجوة السوقية التي يعالجها Campus:</p>
     <table>
@@ -408,6 +418,99 @@ def build_html():
     <div class="figure-caption">الشكل 5: مخطط التسلسل – المحادثة الفورية وحالة الاتصال</div>
     <h2>2.3.4 مخطط النشاط (Activity Diagram) ومخطط الأصناف المفاهيمي</h2>
     <p>يمثل مسار التحقق التدفق المنطقي لفحص بطاقة الطالب: فتح الكاميرا ← توجيه البطاقة أفقياً ← فحص متوازٍ لرمز QR (progres.mesrs.dz) والنص اللاتيني وكشف الوجه ← منح صلاحية الدخول فور نجاح الفحوصات الثلاثة. كما يعكس التصميم المفاهيمي الكيانات الأساسية (المستخدم، المنشور، التعليق، المحادثة، الإشعار) دون كشف تفاصيل الجداول الداخلية حفاظاً على الملكية الفكرية.</p>
+    
+    <h2>2.1.4 جدول المتطلبات غير الوظيفية (NFR)</h2>
+    <table>
+      <tr><th>الرمز</th><th>المتطلب غير الوظيفي</th><th>المعيار المستهدف</th></tr>
+      <tr><td>NFR-01</td><td>الأداء وسرعة الاستجابة</td><td>تحميل الصفحة الرئيسية في أقل من ثانيتين</td></tr>
+      <tr><td>NFR-02</td><td>الأمان والخصوصية</td><td>فحص بطاقة الطالب محلياً دون تخزين الصورة، وتشفير الاتصالات</td></tr>
+      <tr><td>NFR-03</td><td>التوفرية (Availability)</td><td>توافر الخدمة السحابية بنسبة 99.5%</td></tr>
+      <tr><td>NFR-04</td><td>سهولة الاستخدام (UX)</td><td>واجهة بديهية تدعم التخصيص البصري</td></tr>
+      <tr><td>NFR-05</td><td>قابلية التوسّع</td><td>دعم آلاف المستخدمين المتزامنين عبر البنية السحابية</td></tr>
+    </table>
+    <h2>2.2.4 توصيف حالة الاستخدام: المحادثة الفورية والإشعارات</h2>
+    <table>
+      <tr><th>العنصر</th><th>التفصيل</th></tr>
+      <tr><td>الفاعل</td><td>الطالب / الأستاذ + الخدمات السحابية</td></tr>
+      <tr><td>السيناريو الرئيسي</td><td>فتح قائمة الرسائل ← اختيار محادثة ← إرسال رسالة ← بث لحظي وتحديث حالة الاتصال وإرسال إشعار</td></tr>
+    </table>
+    <h2>2.3.5 مخطط النشاط (Activity Diagram) لمسار التحقق</h2>
+    <div class="svg-wrap">
+      <svg width="620" height="220" viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;">
+        <circle cx="560" cy="40" r="10" fill="#0f2547"/>
+        <rect x="400" y="22" width="130" height="36" rx="6" fill="#eff6ff" stroke="#1e4e8c"/><text x="465" y="45" text-anchor="middle" font-size="11" fill="#0f2547">فتح الكاميرا</text>
+        <rect x="220" y="22" width="140" height="36" rx="6" fill="#eff6ff" stroke="#1e4e8c"/><text x="290" y="45" text-anchor="middle" font-size="11" fill="#0f2547">توجيه البطاقة أفقياً</text>
+        <rect x="40" y="22" width="140" height="36" rx="6" fill="#1e4e8c"/><text x="110" y="45" text-anchor="middle" font-size="11" fill="#fff">فحص متوازٍ (ML Kit)</text>
+        <rect x="40" y="90" width="140" height="32" rx="6" fill="#e2e8f0" stroke="#475569"/><text x="110" y="110" text-anchor="middle" font-size="10" fill="#0f2547">QR + OCR + Face</text>
+        <polygon points="290,85 350,115 290,145 230,115" fill="#fff" stroke="#0f2547" stroke-width="1.5"/><text x="290" y="119" text-anchor="middle" font-size="10" fill="#0f2547">نجاح الفحوصات؟</text>
+        <rect x="410" y="97" width="140" height="36" rx="6" fill="#0f2547"/><text x="480" y="120" text-anchor="middle" font-size="11" fill="#fff">منح صلاحية الدخول</text>
+        <rect x="220" y="170" width="140" height="32" rx="6" fill="#fee2e2" stroke="#dc2626"/><text x="290" y="190" text-anchor="middle" font-size="10" fill="#991b1b">إعادة المحاولة</text>
+        <line x1="550" y1="40" x2="530" y2="40" stroke="#64748b"/>
+        <line x1="400" y1="40" x2="360" y2="40" stroke="#64748b"/>
+        <line x1="220" y1="40" x2="180" y2="40" stroke="#64748b"/>
+        <line x1="110" y1="58" x2="110" y2="90" stroke="#64748b"/>
+        <line x1="180" y1="106" x2="230" y2="115" stroke="#64748b"/>
+        <line x1="350" y1="115" x2="410" y2="115" stroke="#16a34a" stroke-width="1.8"/>
+        <line x1="290" y1="145" x2="290" y2="170" stroke="#dc2626" stroke-width="1.8"/>
+      </svg>
+    </div>
+    <div class="figure-caption">الشكل 6: مخطط النشاط (Activity Diagram) لمسار التحقق من بطاقة الطالب</div>
+    <h2>2.3.6 المعمارية العامة عالية المستوى</h2>
+    <div class="svg-wrap">
+      <svg width="620" height="210" viewBox="0 0 620 210" xmlns="http://www.w3.org/2000/svg" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;">
+        <rect x="30" y="20" width="560" height="45" rx="6" fill="#0f2547"/><text x="310" y="47" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">طبقة العرض والواجهات (Presentation Layer - Flutter UI)</text>
+        <rect x="30" y="82" width="560" height="45" rx="6" fill="#1e4e8c"/><text x="310" y="109" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">طبقة المنطق والبيانات (Repositories &amp; State Management)</text>
+        <rect x="30" y="144" width="175" height="45" rx="6" fill="#e2e8f0" stroke="#475569"/><text x="117" y="171" text-anchor="middle" font-size="11" fill="#0f2547" font-weight="bold">Firebase Auth &amp; Firestore</text>
+        <rect x="222" y="144" width="175" height="45" rx="6" fill="#e2e8f0" stroke="#475569"/><text x="310" y="171" text-anchor="middle" font-size="11" fill="#0f2547" font-weight="bold">On-Device ML Kit</text>
+        <rect x="415" y="144" width="175" height="45" rx="6" fill="#e2e8f0" stroke="#475569"/><text x="502" y="171" text-anchor="middle" font-size="11" fill="#0f2547" font-weight="bold">Campus AI (Gemini)</text>
+      </svg>
+    </div>
+    <div class="figure-caption">الشكل 7: المعمارية العامة عالية المستوى لتطبيق Campus</div>
+
+    
+    <h2>2.2.5 توصيف حالة الاستخدام: البحث المفلتر وتخصيص الثيم</h2>
+    <table>
+      <tr><th>العنصر</th><th>التفصيل</th></tr>
+      <tr><td>الفاعل</td><td>الطالب / الأستاذ</td></tr>
+      <tr><td>السيناريو الرئيسي</td><td>فتح شاشة البحث ← إدخال كلمة مفتاحية ← تصفية النتائج حسب الفئة ← عرض النتائج الفورية</td></tr>
+    </table>
+    <h2>2.3.7 شرح التفاعلات بين الـ Actors في مخططات التسلسل</h2>
+    <p>توضح مخططات التسلسل السابقة ثلاثة مبادئ معمارية أساسية: أولاً، فصل واجهة المستخدم عن منطق التحقق؛ ثانياً، معالجة الفحوصات الحساسة (بطاقة الطالب) محلياً عبر ML Kit قبل الاتصال بالسحابة؛ ثالثاً، تمرير سياق المستند المرفق إلى Campus AI بشكل مباشر وآمن لتوليد إجابات دقيقة بلغة المستخدم.</p>
+    <h2>2.4.2 مصفوفة التوافق والأمان (Security &amp; Compatibility)</h2>
+    <table>
+      <tr><th>المحور</th><th>الآلية المعتمدة</th><th>الأثر على المستخدم</th></tr>
+      <tr><td>حماية الهوية</td><td>توثيق ثنائي (PROGRES / .dz)</td><td>منع الحسابات الوهمية</td></tr>
+      <tr><td>الخصوصية</td><td>إمكانية إخفاء حالة الاتصال (Online)</td><td>تحكم كامل بالظهور</td></tr>
+      <tr><td>التوافق</td><td>دعم Android و iOS بواجهة موحدة</td><td>وصول شامل لجميع الطلبة</td></tr>
+    </table>
+
+    
+    <h2>2.3.8 مخطط الأصناف المفاهيمي العام (Conceptual Class Diagram)</h2>
+    <div class="svg-wrap">
+      <svg width="620" height="190" viewBox="0 0 620 190" xmlns="http://www.w3.org/2000/svg" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;">
+        <rect x="20" y="20" width="160" height="65" rx="6" fill="#fff" stroke="#0f2547" stroke-width="1.5"/>
+        <text x="100" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f2547">المستخدم (User)</text>
+        <text x="100" y="60" text-anchor="middle" font-size="9.5" fill="#475569">الدور، التخصص، التوثيق</text>
+        <rect x="230" y="20" width="160" height="65" rx="6" fill="#fff" stroke="#1e4e8c" stroke-width="1.5"/>
+        <text x="310" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e4e8c">المنشور (Post)</text>
+        <text x="310" y="60" text-anchor="middle" font-size="9.5" fill="#475569">النص، الصورة، PDF، الإعجابات</text>
+        <rect x="440" y="20" width="160" height="65" rx="6" fill="#fff" stroke="#0f2547" stroke-width="1.5"/>
+        <text x="520" y="40" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f2547">التعليق (Comment)</text>
+        <text x="520" y="60" text-anchor="middle" font-size="9.5" fill="#475569">المحتوى، الكاتب، الإعجابات</text>
+        <rect x="120" y="115" width="170" height="55" rx="6" fill="#fff" stroke="#1e4e8c" stroke-width="1.5"/>
+        <text x="205" y="135" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e4e8c">المحادثة والرسالة (Chat)</text>
+        <text x="205" y="153" text-anchor="middle" font-size="9.5" fill="#475569">المرسل، المستقبل، التوقيت</text>
+        <rect x="340" y="115" width="170" height="55" rx="6" fill="#fff" stroke="#0f2547" stroke-width="1.5"/>
+        <text x="425" y="135" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f2547">الإشعار (Notification)</text>
+        <text x="425" y="153" text-anchor="middle" font-size="9.5" fill="#475569">النوع، الفاعل، الحالة</text>
+        <line x1="180" y1="52" x2="230" y2="52" stroke="#64748b"/>
+        <line x1="390" y1="52" x2="440" y2="52" stroke="#64748b"/>
+        <line x1="100" y1="85" x2="170" y2="115" stroke="#64748b"/>
+        <line x1="140" y1="85" x2="380" y2="115" stroke="#64748b"/>
+      </svg>
+    </div>
+    <div class="figure-caption">الشكل 7: مخطط الأصناف المفاهيمي العام (Conceptual Class Diagram)</div>
+
     <h1>2.4 المعمارية العامة ومصفوفة التفاعل</h1>
     <table>
       <tr><th>الوظيفة</th><th>طالب</th><th>أستاذ (.dz)</th><th>ML Kit</th><th>Campus AI</th></tr>
@@ -537,6 +640,36 @@ def build_html():
       <li>3. هل تواجه صعوبة في التحقق من موثوقية الحسابات في المجموعات العامة؟</li>
       <li>4. ما مدى حاجتك إلى مساعد ذكاء اصطناعي مدمج يجيب عن أسئلتك من ملفات PDF مباشرة؟</li>
     </ul>
+
+
+    <h1>الملحق (د): بطاقة تعريف المؤسسة الناشئة (Startup Fact Sheet)</h1>
+    <table>
+      <tr><th>البيان</th><th>التفصيل</th></tr>
+      <tr><td>اسم المشروع</td><td>Campus</td></tr>
+      <tr><td>المجال</td><td>تكنولوجيا التعليم (EdTech) والتواصل الأكاديمي الذكي</td></tr>
+      <tr><td>نموذج الإيرادات</td><td>Freemium + باقات B2B للمؤسسات التعليمية</td></tr>
+      <tr><td>المرحلة الحالية</td><td>نموذج أولي فعّال (MVP) جاهز للإطلاق التجريبي</td></tr>
+    </table>
+
+
+    <h1>الملحق (هـ): معجم المصطلحات الأكاديمية والتجارية</h1>
+    <table>
+      <tr><th>المصطلح</th><th>التعريف المختصر</th></tr>
+      <tr><td>القرار 1275</td><td>قرار وزاري جزائري يربط مذكرة التخرج بإنشاء مؤسسة ناشئة أو براءة اختراع.</td></tr>
+      <tr><td>المنتج الأولي (MVP)</td><td>نسخة أولية عملية من التطبيق تضم الميزات الأساسية للتحقق من السوق.</td></tr>
+      <tr><td>نموذج Freemium</td><td>نموذج تسعير يتيح الاستخدام الأساسي مجاناً مع مزايا متقدمة مدفوعة.</td></tr>
+      <tr><td>نقطة التعادل</td><td>مستوى المبيعات الذي تتساوى عنده الإيرادات مع التكاليف الكلية.</td></tr>
+    </table>
+
+
+    <h1>الملحق (و): خطة العرض الشفوي أمام لجنة المناقشة (Soutenance Pitch)</h1>
+    <table>
+      <tr><th>المرحلة</th><th>المدة</th><th>المحتوى الرئيسي</th></tr>
+      <tr><td>1. المشكلة والفرصة</td><td>2 دقيقة</td><td>تشتت الطلبة في المجموعات العامة وصعوبة مراجعة ملفات PDF</td></tr>
+      <tr><td>2. الحل والـ MVP</td><td>4 دقائق</td><td>عرض حي لتطبيق Campus: التوثيق المزدوج + Campus AI</td></tr>
+      <tr><td>3. نموذج العمل والتسويق</td><td>4 دقائق</td><td>استعراض مخطط BMC، مصادر الإيرادات، وخطة النمو</td></tr>
+      <tr><td>4. الخاتمة والآفاق</td><td>2 دقيقة</td><td>ملخص الجدوى، حماية الملكية الفكرية، وخطوات ما بعد التخرج</td></tr>
+    </table>
 
 </body></html>""")
     with open(HTML_PATH, "w", encoding="utf-8") as f:
